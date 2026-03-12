@@ -1,0 +1,338 @@
+{
+  "appgroup_id": "69b2765733573228e952b73e",
+  "appgroup_name": "Fernbedienungs-Verwaltung",
+  "apps": {
+    "funktionen": {
+      "app_id": "69b2763daaeb34a521d27e44",
+      "name": "Funktionen",
+      "controls": {
+        "funktionsname": {
+          "identifier": "funktionsname",
+          "label": "Funktionsname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "funktionskategorie": {
+          "identifier": "funktionskategorie",
+          "label": "Funktionskategorie",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_data": {
+            "tv": "TV",
+            "stb": "STB (Set-Top-Box)",
+            "video": "Video",
+            "audio": "Audio",
+            "navigation": "Navigation",
+            "numerisch": "Numerisch",
+            "mediensteuerung": "Mediensteuerung",
+            "sonstige": "Sonstige"
+          }
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "befehlscode": {
+          "identifier": "befehlscode",
+          "label": "Befehlscode",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        }
+      }
+    },
+    "tasten": {
+      "app_id": "69b27642ef312ba9fb1f98c8",
+      "name": "Tasten",
+      "controls": {
+        "tasten_typ": {
+          "identifier": "tasten_typ",
+          "label": "Tastentyp",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_data": {
+            "navigation": "Navigationstaste",
+            "funktion": "Funktionstaste",
+            "medien": "Mediensteuerung",
+            "power": "Ein/Aus-Taste",
+            "volume_programm": "Lautst\u00e4rke/Programm",
+            "numerisch": "Numerische Taste (0-9)"
+          }
+        },
+        "position_beschreibung": {
+          "identifier": "position_beschreibung",
+          "label": "Position auf Fernbedienung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "tastenlabel": {
+          "identifier": "tastenlabel",
+          "label": "Aufschrift/Label",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "tasten_bezeichnung": {
+          "identifier": "tasten_bezeichnung",
+          "label": "Tastenbezeichnung",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        }
+      }
+    },
+    "tastenbelegung": {
+      "app_id": "69b27643de047165f59c7806",
+      "name": "Tastenbelegung",
+      "controls": {
+        "taste_referenz": {
+          "identifier": "taste_referenz",
+          "label": "Taste",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Tasten' with the id `69b27642ef312ba9fb1f98c8` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/apps/69b27642ef312ba9fb1f98c8/<record-id>` (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_app": "https://my.living-apps.de/rest/apps/69b27642ef312ba9fb1f98c8"
+        },
+        "funktion_referenz": {
+          "identifier": "funktion_referenz",
+          "label": "Zugewiesene Funktion",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Funktionen' with the id `69b2763daaeb34a521d27e44` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/apps/69b2763daaeb34a521d27e44/<record-id>` (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_app": "https://my.living-apps.de/rest/apps/69b2763daaeb34a521d27e44"
+        },
+        "belegungskontext": {
+          "identifier": "belegungskontext",
+          "label": "Kontext/Modus",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        }
+      }
+    },
+    "tastengruppen": {
+      "app_id": "69b2764372fecf2d23091896",
+      "name": "Tastengruppen",
+      "controls": {
+        "gruppenname": {
+          "identifier": "gruppenname",
+          "label": "Gruppenname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "gruppenbeschreibung": {
+          "identifier": "gruppenbeschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "tasten_in_gruppe": {
+          "identifier": "tasten_in_gruppe",
+          "label": "Tasten in dieser Gruppe",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Tasten' with the id `69b27642ef312ba9fb1f98c8` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/apps/69b27642ef312ba9fb1f98c8/<record-id>` (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_app": "https://my.living-apps.de/rest/apps/69b27642ef312ba9fb1f98c8"
+        }
+      }
+    },
+    "schnellkonfiguration": {
+      "app_id": "69b2764446837022d3f71872",
+      "name": "Schnellkonfiguration",
+      "controls": {
+        "konfigurationsnotiz": {
+          "identifier": "konfigurationsnotiz",
+          "label": "Notiz",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true
+        },
+        "taste_auswaehlen": {
+          "identifier": "taste_auswaehlen",
+          "label": "Taste",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Tasten' with the id `69b27642ef312ba9fb1f98c8` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/apps/69b27642ef312ba9fb1f98c8/<record-id>` (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_app": "https://my.living-apps.de/rest/apps/69b27642ef312ba9fb1f98c8"
+        },
+        "funktion_zuweisen": {
+          "identifier": "funktion_zuweisen",
+          "label": "Funktion zuweisen",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "description": "A reference to a LivingApp record from the target lookup app 'Funktionen' with the id `69b2763daaeb34a521d27e44` (or `null`/`None`).\n\nThe field value will be a valid record URL in the form `https://my.living-apps.de/rest/apps/69b2763daaeb34a521d27e44/<record-id>` (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": false,
+          "in_expert_search": true,
+          "lookup_app": "https://my.living-apps.de/rest/apps/69b2763daaeb34a521d27e44"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Funktionen",
+      "Tasten",
+      "Tastenbelegung",
+      "Tastengruppen",
+      "Schnellkonfiguration"
+    ]
+  }
+}
